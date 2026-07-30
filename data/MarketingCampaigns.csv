@@ -1,0 +1,131 @@
+﻿campaign_id,campaign_name,campaign_type,channel,start_date, end_date,budget,impressions,clicks,conversions,conversion_rate,revenue_attributed,roi_percentage,status
+CAMP-0001,Google Ads New Year Fitness Season 2022,Seasonal Promotion,Google Ads,1/1/2022,1/20/2022,157500,346523,14724,716,4.86,801233.38,455.62,Completed - Successful
+CAMP-0002,YouTube New Year Fitness Season 2022 Extension,Seasonal Promotion,YouTube,1/1/2022,1/20/2022,203600,716144,7448,76,1.02,163101.24,-20.83,Completed - Underperformed
+CAMP-0003,Meta Ads First Order Discount Campaign,Acquisition,Meta Ads,1/11/2022,1/22/2022,214500,463050,8027,341,4.25,895710.49,377.91,Completed - Successful
+CAMP-0004,Google Ads Fitness Beginner Outreach,Acquisition,Google Ads,1/16/2022,2/15/2022,196600,1054971,35076,1003,2.86,798719.34,335.67,Completed - Successful
+CAMP-0005,YouTube Health Stack Bundle Launch Campaign,Product Launch,YouTube,1/17/2022,1/27/2022,113700,342780,7302,202,2.77,330868.95,232.73,Completed - Successful
+CAMP-0006,Meta Ads First Order Discount Campaign,Acquisition,Meta Ads,2/2/2022,3/15/2022,190700,509733,13469,464,3.44,670331.55,209.16,Completed - Successful
+CAMP-0007,Meta Ads Lookalike Acquisition Push,Acquisition,Meta Ads,2/7/2022,2/20/2022,214400,419038,11611,308,2.65,1199914.51,386.71,Completed - Successful
+CAMP-0008,Meta Ads First Order Discount Campaign,Acquisition,Meta Ads,2/14/2022,2/25/2022,218000,730708,10822,407,3.76,765866,234.71,Completed - Successful
+CAMP-0009,Meta Ads Come Back Special,Win-Back,Meta Ads,2/15/2022,2/28/2022,53400,96889,1900,62,3.26,87012.16,60.64,Completed - Successful
+CAMP-0010,Meta Ads First Order Discount Campaign,Acquisition,Meta Ads,2/17/2022,3/3/2022,108000,188347,7175,277,3.86,560083.45,410.8,Completed - Successful
+CAMP-0011,Influencer Reactivation Offer,Win-Back,Influencer,2/21/2022,3/25/2022,22200,37569,541,25,4.62,54591.66,178.31,Completed - Successful
+CAMP-0012,Google Ads Lookalike Acquisition Push,Acquisition,Google Ads,2/22/2022,2/28/2022,82500,361191,5985,393,6.57,270310.36,225.1,Completed - Successful
+CAMP-0013,Email Loyal Customer Rewards,Retention,Email,2/23/2022,4/18/2022,81000,54587,11629,985,8.47,261765.71,230.26,Completed - Successful
+CAMP-0014,Email Lookalike Acquisition Push,Acquisition,Email,2/27/2022,4/8/2022,179700,141011,21389,1319,6.17,288272.24,39.95,Completed - Average
+CAMP-0015,Meta Ads Monthly Refill Nudge,Retention,Meta Ads,3/1/2022,4/1/2022,71400,257554,8182,192,2.35,149081.4,126.95,Completed - Successful
+CAMP-0016,Influencer First Order Discount Campaign,Acquisition,Influencer,3/4/2022,4/3/2022,215100,439217,6766,222,3.28,750328.74,291.45,Completed - Successful
+CAMP-0017,Google Ads Monthly Refill Nudge,Retention,Google Ads,3/5/2022,3/24/2022,71600,181645,4990,181,3.63,206577.93,195.6,Completed - Successful
+CAMP-0018,Email Introducing Isolate Protein Unflavoured,Product Launch,Email,3/14/2022,4/19/2022,142700,162348,40181,3074,7.65,487284.03,214.66,Completed - Successful
+CAMP-0019,Google Ads First Order Discount Campaign,Acquisition,Google Ads,4/5/2022,5/14/2022,170200,326610,7525,266,3.53,317220.1,110.71,Completed - Successful
+CAMP-0020,Meta Ads Reorder Reminder Campaign,Retention,Meta Ads,4/7/2022,6/4/2022,67300,116740,2785,126,4.52,346299.85,351.72,Completed - Successful
+CAMP-0021,Google Ads Summer Transformation 2022,Seasonal Promotion,Google Ads,4/15/2022,5/31/2022,158000,634033,24073,757,3.14,1045163.5,524.38,Completed - Successful
+CAMP-0022,YouTube First Order Discount Campaign,Acquisition,YouTube,4/15/2022,5/30/2022,158100,439943,4097,108,2.64,292824.45,112.36,Completed - Successful
+CAMP-0023,Meta Ads Performance Stack Bundle Launch Campaign,Product Launch,Meta Ads,4/18/2022,5/21/2022,184400,527748,18636,545,2.92,971083.86,378.39,Completed - Successful
+CAMP-0024,Google Ads New Customer Drive,Acquisition,Google Ads,4/19/2022,5/16/2022,88600,244910,7616,545,7.16,414339.74,377.55,Completed - Successful
+CAMP-0025,YouTube Win-Back Discount Push,Win-Back,YouTube,4/22/2022,5/16/2022,60300,101725,1662,49,2.95,142317.44,130.78,Completed - Successful
+CAMP-0026,YouTube New User Sign-Up Blitz,Acquisition,YouTube,4/28/2022,5/28/2022,142200,363257,4294,129,3,152154.01,1.74,Completed - Average
+CAMP-0027,Email Reorder Reminder Campaign,Retention,Email,5/4/2022,6/15/2022,85700,97908,23502,1641,6.98,464123.27,427.01,Completed - Successful
+CAMP-0028,YouTube New Customer Drive,Acquisition,YouTube,5/10/2022,6/4/2022,81300,253197,3938,98,2.49,109071.1,21.96,Completed - Average
+CAMP-0029,Meta Ads Lookalike Acquisition Push,Acquisition,Meta Ads,5/15/2022,6/21/2022,221300,403770,14605,646,4.42,1261897.94,490.38,Completed - Successful
+CAMP-0030,Meta Ads New Customer Drive,Acquisition,Meta Ads,5/16/2022,5/28/2022,119900,207719,5820,273,4.69,357285.75,190.38,Completed - Successful
+CAMP-0031,Influencer First Order Discount Campaign,Acquisition,Influencer,5/20/2022,6/13/2022,97600,265950,7166,195,2.72,140596.15,41.66,Completed - Average
+CAMP-0032,Google Ads New User Sign-Up Blitz,Acquisition,Google Ads,5/24/2022,6/17/2022,178600,485387,12121,811,6.69,786724.38,357.34,Completed - Successful
+CAMP-0033,YouTube Fitness Beginner Outreach,Acquisition,YouTube,5/25/2022,6/15/2022,116500,194366,1555,21,1.35,189760.04,86.75,Completed - Successful
+CAMP-0034,Meta Ads New Customer Drive,Acquisition,Meta Ads,6/8/2022,7/23/2022,211200,533729,16391,471,2.87,605604.72,164.59,Completed - Successful
+CAMP-0035,Meta Ads Lookalike Acquisition Push,Acquisition,Meta Ads,6/10/2022,7/10/2022,181200,357927,8072,344,4.26,217315.8,13.61,Completed - Average
+CAMP-0036,Meta Ads Lookalike Acquisition Push,Acquisition,Meta Ads,6/12/2022,6/26/2022,97500,198324,3241,189,5.83,403739.51,306.32,Completed - Successful
+CAMP-0037,Meta Ads First Order Discount Campaign,Acquisition,Meta Ads,6/14/2022,6/26/2022,195300,783603,27145,617,2.27,552108.46,210.2,Completed - Successful
+CAMP-0038,Influencer Lookalike Acquisition Push,Acquisition,Influencer,6/19/2022,7/14/2022,209700,560033,9056,143,1.58,456548.57,92.06,Completed - Successful
+CAMP-0039,Meta Ads Lookalike Acquisition Push,Acquisition,Meta Ads,7/4/2022,8/12/2022,190100,846147,12301,307,2.5,274060.48,62.48,Completed - Successful
+CAMP-0040,Influencer Fitness Beginner Outreach,Acquisition,Influencer,7/28/2022,8/4/2022,83200,203377,3267,43,1.32,66771.37,-6.27,Completed - Underperformed
+CAMP-0041,Google Ads New User Sign-Up Blitz,Acquisition,Google Ads,8/2/2022,8/15/2022,244100,1252628,53165,2208,4.15,1502556.82,439.49,Completed - Successful
+CAMP-0042,Google Ads New Customer Drive,Acquisition,Google Ads,8/4/2022,8/30/2022,165800,476793,15093,745,4.94,859169.76,432.78,Completed - Successful
+CAMP-0043,Email Win-Back Discount Push,Win-Back,Email,9/2/2022,9/30/2022,41500,28958,7159,739,10.32,279408.01,541.16,Completed - Successful
+CAMP-0044,Meta Ads Introducing Wellness Protein Bundle,Product Launch,Meta Ads,9/9/2022,9/22/2022,276200,525909,10583,485,4.58,272319.17,15.67,Completed - Average
+CAMP-0045,Meta Ads New User Sign-Up Blitz,Acquisition,Meta Ads,9/24/2022,11/6/2022,152000,590755,15770,806,5.11,334347.71,153.17,Completed - Successful
+CAMP-0046,Meta Ads New Customer Drive,Acquisition,Meta Ads,10/9/2022,10/22/2022,233600,568635,16401,401,2.44,614698.78,180.38,Completed - Successful
+CAMP-0047,Meta Ads Diwali Dhamaka 2022,Seasonal Promotion,Meta Ads,10/10/2022,11/5/2022,196600,1015903,22756,950,4.17,220131.18,10.77,Completed - Average
+CAMP-0048,Email Diwali Dhamaka 2022 Extension,Seasonal Promotion,Email,10/10/2022,11/5/2022,228800,254391,29836,4468,14.98,1203384,424.46,Completed - Successful
+CAMP-0049,Influencer Monthly Refill Nudge,Retention,Influencer,10/10/2022,11/14/2022,56400,98347,2239,66,2.95,156548.81,167.19,Completed - Successful
+CAMP-0050,Meta Ads Subscribe & Save Push,Retention,Meta Ads,10/10/2022,10/20/2022,37100,147480,3542,150,4.23,128168.49,251.51,Completed - Successful
+CAMP-0051,Email Reorder Reminder Campaign,Retention,Email,10/13/2022,11/17/2022,86600,62228,15306,2343,15.31,627651.8,547.5,Completed - Successful
+CAMP-0052,Google Ads First Order Discount Campaign,Acquisition,Google Ads,11/7/2022,11/30/2022,226600,444571,13495,854,6.33,1285825.74,496.23,Completed - Successful
+CAMP-0053,Google Ads Lookalike Acquisition Push,Acquisition,Google Ads,11/11/2022,12/25/2022,181500,420983,20269,616,3.04,1049999.86,442.76,Completed - Successful
+CAMP-0054,Google Ads First Order Discount Campaign,Acquisition,Google Ads,11/15/2022,12/13/2022,155500,533496,14856,414,2.79,788690.54,404.51,Completed - Successful
+CAMP-0055,Meta Ads New Customer Drive,Acquisition,Meta Ads,11/21/2022,12/17/2022,136000,255061,8718,437,5.01,345589.36,183.89,Completed - Successful
+CAMP-0056,Influencer New User Sign-Up Blitz,Acquisition,Influencer,11/27/2022,12/19/2022,86800,195857,5546,118,2.13,165465.26,85.87,Completed - Successful
+CAMP-0057,YouTube Fitness Beginner Outreach,Acquisition,YouTube,12/8/2022,1/18/2023,119700,246744,3843,131,3.41,121916.62,5.46,Completed - Average
+CAMP-0058,Email Year-End Sale 2022,Seasonal Promotion,Email,12/15/2022,12/31/2022,263600,235668,53376,5750,10.77,1419454.61,407.35,Completed - Successful
+CAMP-0059,Influencer Year-End Sale 2022 Extension,Seasonal Promotion,Influencer,12/15/2022,12/31/2022,177300,410083,11491,220,1.91,560858.62,175.35,Completed - Successful
+CAMP-0060,Influencer Monthly Refill Nudge,Retention,Influencer,12/16/2022,1/31/2023,56900,171395,2886,93,3.22,163345.81,201.19,Completed - Successful
+CAMP-0061,Meta Ads Whey Protein Strawberry Launch Campaign,Product Launch,Meta Ads,12/21/2022,12/29/2022,113500,412255,10579,751,7.1,534768.64,360.63,Completed - Successful
+CAMP-0062,Meta Ads New Year Fitness Season 2023,Seasonal Promotion,Meta Ads,1/1/2023,1/20/2023,218400,1117417,23166,984,4.25,791326.79,296.92,Completed - Successful
+CAMP-0063,YouTube New Year Fitness Season 2023 Extension,Seasonal Promotion,YouTube,1/1/2023,1/20/2023,383600,1296514,6861,259,3.77,427488.69,0.07,Completed - Average
+CAMP-0064,YouTube Come Back Special,Win-Back,YouTube,1/4/2023,2/16/2023,37300,62910,423,15,3.55,52287.07,54.55,Completed - Successful
+CAMP-0065,YouTube Lookalike Acquisition Push,Acquisition,YouTube,1/13/2023,2/4/2023,244600,1278933,7573,124,1.64,179140.72,-22.91,Completed - Underperformed
+CAMP-0066,Meta Ads Win-Back Discount Push,Win-Back,Meta Ads,1/17/2023,2/25/2023,38200,131153,4726,180,3.81,186423.83,401.81,Completed - Successful
+CAMP-0067,Google Ads Monthly Refill Nudge,Retention,Google Ads,1/28/2023,2/28/2023,36300,77516,1646,65,3.95,80488.7,102.97,Completed - Successful
+CAMP-0068,Meta Ads Fitness Beginner Outreach,Acquisition,Meta Ads,2/8/2023,2/20/2023,241000,856621,24177,985,4.07,661343.28,175.86,Completed - Successful
+CAMP-0069,Google Ads First Order Discount Campaign,Acquisition,Google Ads,2/11/2023,3/4/2023,99700,662379,27211,1371,5.04,421161.32,387.65,Completed - Successful
+CAMP-0070,Google Ads Fitness Beginner Outreach,Acquisition,Google Ads,2/16/2023,3/15/2023,136700,295789,6994,538,7.69,667781.8,346.5,Completed - Successful
+CAMP-0071,Google Ads New User Sign-Up Blitz,Acquisition,Google Ads,2/17/2023,3/28/2023,213700,1260094,33526,1526,4.55,712826.09,210.52,Completed - Successful
+CAMP-0072,Meta Ads New User Sign-Up Blitz,Acquisition,Meta Ads,2/21/2023,3/3/2023,181000,375118,5738,294,5.12,1012504.77,442.31,Completed - Successful
+CAMP-0073,Google Ads Fitness Beginner Outreach,Acquisition,Google Ads,2/22/2023,3/13/2023,84300,337719,4498,175,3.89,159389.11,94.42,Completed - Successful
+CAMP-0074,Meta Ads First Order Discount Campaign,Acquisition,Meta Ads,2/26/2023,3/23/2023,200600,908196,25720,1414,5.5,489285.52,170.34,Completed - Successful
+CAMP-0075,Google Ads Loyal Customer Rewards,Retention,Google Ads,2/27/2023,3/16/2023,43600,159449,7832,515,6.58,239441.9,394.52,Completed - Successful
+CAMP-0076,Influencer Loyal Customer Rewards,Retention,Influencer,3/16/2023,4/3/2023,77900,167335,2603,128,4.92,318258.51,283.24,Completed - Successful
+CAMP-0077,Meta Ads New User Sign-Up Blitz,Acquisition,Meta Ads,3/25/2023,4/22/2023,175500,670965,10099,469,4.64,751907.54,363.44,Completed - Successful
+CAMP-0078,Email Come Back Special,Win-Back,Email,3/26/2023,4/6/2023,63600,48306,4638,295,6.36,75424.9,38.37,Completed - Average
+CAMP-0079,YouTube Creatine + Glutamine Blend Early Access Push,Product Launch,YouTube,4/2/2023,4/22/2023,289400,1597609,30230,478,1.58,839312.69,185.75,Completed - Successful
+CAMP-0080,Meta Ads Fitness Beginner Outreach,Acquisition,Meta Ads,4/14/2023,5/10/2023,147800,558367,18946,1029,5.43,402810.3,174.66,Completed - Successful
+CAMP-0081,Meta Ads Summer Transformation 2023,Seasonal Promotion,Meta Ads,4/15/2023,5/31/2023,431000,901471,14205,553,3.89,1561533.72,215.91,Completed - Successful
+CAMP-0082,Meta Ads Pre-Workout Unflavoured Edition Early Access Push,Product Launch,Meta Ads,4/18/2023,5/5/2023,162300,423860,3625,84,2.32,229056.21,53.56,Completed - Successful
+CAMP-0083,Google Ads Fitness Beginner Outreach,Acquisition,Google Ads,4/24/2023,5/4/2023,246300,1095327,26270,698,2.66,931755.53,299.34,Completed - Successful
+CAMP-0084,YouTube New Customer Drive,Acquisition,YouTube,5/1/2023,6/11/2023,234800,422058,7021,118,1.68,522647.42,104.1,Completed - Successful
+CAMP-0085,Influencer BCAA Mango Edition Launch Campaign,Product Launch,Influencer,5/7/2023,6/1/2023,153100,430357,14601,265,1.81,546553.9,250.37,Completed - Successful
+CAMP-0086,Google Ads New Customer Drive,Acquisition,Google Ads,5/15/2023,5/24/2023,106900,498017,20341,865,4.25,453905.12,270.38,Completed - Successful
+CAMP-0087,Google Ads Fitness Beginner Outreach,Acquisition,Google Ads,5/17/2023,6/25/2023,154400,366162,5776,217,3.76,788847.91,385.52,Completed - Successful
+CAMP-0088,Email Reorder Reminder Campaign,Retention,Email,5/19/2023,7/2/2023,66600,94095,10903,1265,11.6,320785.55,436.9,Completed - Successful
+CAMP-0089,Meta Ads New User Sign-Up Blitz,Acquisition,Meta Ads,5/24/2023,6/18/2023,181400,1052246,9565,253,2.65,181581.99,2.75,Completed - Average
+CAMP-0090,Meta Ads Reactivation Offer,Win-Back,Meta Ads,5/28/2023,6/6/2023,37600,125745,1588,101,6.36,128445.15,267.97,Completed - Successful
+CAMP-0091,Meta Ads Lookalike Acquisition Push,Acquisition,Meta Ads,6/1/2023,6/17/2023,176300,1076340,31386,965,3.07,447987.43,160.37,Completed - Successful
+CAMP-0092,Meta Ads Lookalike Acquisition Push,Acquisition,Meta Ads,6/14/2023,6/28/2023,170300,917882,29399,1498,5.1,542894.23,245.66,Completed - Successful
+CAMP-0093,Meta Ads New Customer Drive,Acquisition,Meta Ads,6/20/2023,7/20/2023,224800,768553,16791,442,2.63,343604.4,75.58,Completed - Successful
+CAMP-0094,Email Loyal Customer Rewards,Retention,Email,6/23/2023,7/27/2023,48400,59346,14570,1833,12.58,378777.67,630.32,Completed - Successful
+CAMP-0095,Meta Ads First Order Discount Campaign,Acquisition,Meta Ads,6/26/2023,8/3/2023,216200,415726,10204,367,3.6,468545.07,147.96,Completed - Successful
+CAMP-0096,Meta Ads Omega-3 + D3 Combo Launch Campaign,Product Launch,Meta Ads,7/7/2023,7/18/2023,231800,1329303,40573,1138,2.8,1272034.47,403.37,Completed - Successful
+CAMP-0097,Email Reorder Reminder Campaign,Retention,Email,7/9/2023,9/5/2023,58200,40084,4734,269,5.68,207170.74,213.02,Completed - Successful
+CAMP-0098,Influencer Fitness Beginner Outreach,Acquisition,Influencer,7/12/2023,7/19/2023,88700,316931,5618,172,3.06,153723.59,70.75,Completed - Successful
+CAMP-0099,Influencer Monthly Refill Nudge,Retention,Influencer,7/16/2023,7/22/2023,50200,223837,4330,84,1.94,91907,76.6,Completed - Successful
+CAMP-0100,Google Ads First Order Discount Campaign,Acquisition,Google Ads,7/20/2023,8/27/2023,157100,294328,10162,683,6.72,533093.24,218.25,Completed - Successful
+CAMP-0101,Google Ads New Customer Drive,Acquisition,Google Ads,7/27/2023,9/6/2023,101300,264620,5815,378,6.5,547936.69,400.68,Completed - Successful
+CAMP-0102,Email Reactivation Offer,Win-Back,Email,8/9/2023,8/29/2023,58300,75264,7012,550,7.84,248014.44,356.69,Completed - Successful
+CAMP-0103,Email Win-Back Discount Push,Win-Back,Email,8/13/2023,9/2/2023,52800,41573,4425,385,8.7,391625.82,637.74,Completed - Successful
+CAMP-0104,YouTube Loyal Customer Rewards,Retention,YouTube,8/14/2023,10/10/2023,49300,178935,2420,78,3.22,160249.9,241.83,Completed - Successful
+CAMP-0105,YouTube Win-Back Discount Push,Win-Back,YouTube,8/15/2023,9/17/2023,45600,94766,1410,26,1.84,105241.3,119.98,Completed - Successful
+CAMP-0106,Google Ads Lookalike Acquisition Push,Acquisition,Google Ads,8/20/2023,9/21/2023,197300,639231,30307,3071,10.13,911130.58,429.28,Completed - Successful
+CAMP-0107,Google Ads New User Sign-Up Blitz,Acquisition,Google Ads,8/25/2023,9/22/2023,180900,379039,16019,980,6.12,576304.68,238.73,Completed - Successful
+CAMP-0108,Google Ads Come Back Special,Win-Back,Google Ads,9/5/2023,9/22/2023,53200,131003,4154,184,4.43,348336.88,503.07,Completed - Successful
+CAMP-0109,Google Ads Lookalike Acquisition Push,Acquisition,Google Ads,9/5/2023,10/4/2023,236700,862888,33393,1596,4.78,1321277.81,393.87,Completed - Successful
+CAMP-0110,Google Ads First Order Discount Campaign,Acquisition,Google Ads,9/12/2023,9/18/2023,132500,560485,13978,412,2.95,208080.74,56.68,Completed - Successful
+CAMP-0111,Meta Ads Lookalike Acquisition Push,Acquisition,Meta Ads,9/17/2023,10/18/2023,218900,499167,11123,206,1.85,223145.92,-7.78,Completed - Underperformed
+CAMP-0112,Google Ads New Customer Drive,Acquisition,Google Ads,9/26/2023,10/11/2023,104300,578624,22193,1001,4.51,411351.24,308.76,Completed - Successful
+CAMP-0113,Meta Ads New User Sign-Up Blitz,Acquisition,Meta Ads,10/8/2023,11/9/2023,245700,1518407,40043,630,1.57,403497.82,54.81,Completed - Successful
+CAMP-0114,Google Ads Diwali Dhamaka 2023,Seasonal Promotion,Google Ads,10/10/2023,11/5/2023,317100,1253004,20001,847,4.23,1413269.24,379.07,Completed - Successful
+CAMP-0115,Email Diwali Dhamaka 2023 Extension,Seasonal Promotion,Email,10/10/2023,11/5/2023,308700,603541,90279,4743,5.25,753281.77,134.12,Completed - Successful
+CAMP-0116,Influencer New User Sign-Up Blitz,Acquisition,Influencer,10/18/2023,10/24/2023,177800,1179796,20122,703,3.49,259047.76,60.78,Completed - Successful
+CAMP-0117,Meta Ads New User Sign-Up Blitz,Acquisition,Meta Ads,10/18/2023,10/28/2023,189000,438499,14359,529,3.68,663145.4,211.28,Completed - Successful
+CAMP-0118,Meta Ads Reorder Reminder Campaign,Retention,Meta Ads,10/19/2023,12/5/2023,35000,131051,2559,109,4.26,119366.19,258.52,Completed - Successful
+CAMP-0119,Google Ads Win-Back Discount Push,Win-Back,Google Ads,10/24/2023,11/7/2023,63200,392171,8965,492,5.49,162343.19,131.58,Completed - Successful
+CAMP-0120,Email Reactivation Offer,Win-Back,Email,11/4/2023,11/17/2023,25800,33404,6983,584,8.36,165009.23,588.31,Completed - Successful
+CAMP-0121,Google Ads New User Sign-Up Blitz,Acquisition,Google Ads,11/4/2023,12/10/2023,149400,427440,14869,305,2.05,155868.66,2.96,Completed - Average
+CAMP-0122,Google Ads New Customer Drive,Acquisition,Google Ads,11/6/2023,11/19/2023,201700,398617,10116,237,2.34,221764.08,0.44,Completed - Average
+CAMP-0123,Google Ads Fitness Beginner Outreach,Acquisition,Google Ads,11/11/2023,11/25/2023,91600,522600,15793,664,4.2,302242,234.79,Completed - Successful
+CAMP-0124,YouTube Fitness Beginner Outreach,Acquisition,YouTube,11/14/2023,12/5/2023,223700,608800,5806,205,3.53,573367.12,173.09,Completed - Successful
+CAMP-0125,Google Ads Lookalike Acquisition Push,Acquisition,Google Ads,11/15/2023,11/23/2023,125400,340649,6085,508,8.35,689488.68,482.93,Completed - Successful
+CAMP-0126,Meta Ads Fitness Beginner Outreach,Acquisition,Meta Ads,12/12/2023,12/22/2023,223600,681509,13927,536,3.85,1135380.28,406.18,Completed - Successful
+CAMP-0127,Meta Ads Year-End Sale 2023,Seasonal Promotion,Meta Ads,12/15/2023,12/31/2023,432900,1319678,28798,477,1.66,528348.87,19.84,Completed
+CAMP-0128,Influencer Year-End Sale 2023 Extension,Seasonal Promotion,Influencer,12/15/2023,12/31/2023,183500,316806,8717,211,2.42,336820.84,83.52,Completed
+CAMP-0129,Google Ads Mass Gainer Vanilla 3kg Early Access Push,Product Launch,Google Ads,12/24/2023,12/31/2023,243700,593476,21331,705,3.31,1446791.85,493.17,Completed
+CAMP-0130,YouTube Lookalike Acquisition Push,Acquisition,YouTube,12/26/2023,12/31/2023,170800,473055,8901,442,4.97,550538.59,226.08,Completed

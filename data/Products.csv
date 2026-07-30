@@ -1,0 +1,32 @@
+﻿product_id,product_name,category,sub_category,flavour_variant,package_size,cost_price,selling_price,profit_margin_pct, launch_date,is_active
+PROD001,NutriPulse Whey Protein - Chocolate 1kg,Protein,Whey Protein,Chocolate,1kg,980.5,1499,34.59,2022-01-10,1
+PROD002,NutriPulse Whey Protein - Vanilla 1kg,Protein,Whey Protein,Vanilla,1kg,971.95,1499,35.16,2022-01-04,1
+PROD003,NutriPulse Whey Protein - Strawberry 1kg,Protein,Whey Protein,Strawberry,1kg,1044.34,1549,32.58,2022-10-04,1
+PROD004,NutriPulse Whey Protein - Chocolate 2kg,Protein,Whey Protein,Chocolate,2kg,1756.24,2699,34.93,2022-01-04,1
+PROD005,NutriPulse Whey Protein - Mango 1kg,Protein,Whey Protein,Mango,1kg,940.55,1549,39.28,2023-02-04,1
+PROD006,NutriPulse Whey Protein - Unflavoured 1kg,Protein,Whey Protein,Unflavoured,1kg,1014.82,1499,32.3,2023-09-17,1
+PROD007,NutriPulse Whey Protein - Chocolate 500g,Protein,Whey Protein,Chocolate,500g,548.88,849,35.35,2022-01-16,1
+PROD008,NutriPulse Isolate Protein - Chocolate 1kg,Protein,Isolate Protein,Chocolate,1kg,1412,2099,32.73,2022-01-28,1
+PROD009,NutriPulse Isolate Protein - Unflavoured 1kg,Protein,Isolate Protein,Unflavoured,1kg,1349.92,1999,32.47,2022-02-06,1
+PROD010,NutriPulse Isolate Protein - Vanilla 2kg,Protein,Isolate Protein,Vanilla,2kg,2545.71,3799,32.99,2023-02-13,1
+PROD011,NutriPulse Mass Gainer - Chocolate 1kg,Weight Gainer,Mass Gainer,Chocolate,1kg,668.83,999,33.05,2022-02-07,1
+PROD012,NutriPulse Mass Gainer - Chocolate 3kg,Weight Gainer,Mass Gainer,Chocolate,3kg,1416.6,2199,35.58,2022-02-06,1
+PROD013,NutriPulse Mass Gainer - Vanilla 3kg,Weight Gainer,Mass Gainer,Vanilla,3kg,1480.37,2199,32.68,2022-08-19,1
+PROD014,NutriPulse Mass Gainer - Strawberry 1kg,Weight Gainer,Mass Gainer,Strawberry,1kg,673.35,1049,35.81,2022-08-16,1
+PROD015,NutriPulse Creatine Monohydrate - Unflavoured 250g,Creatine,Creatine Monohydrate,Unflavoured,250g,331.64,649,48.9,2022-01-09,1
+PROD016,NutriPulse Creatine Monohydrate - Unflavoured 500g,Creatine,Creatine Monohydrate,Unflavoured,500g,582.14,1099,47.03,2022-01-10,1
+PROD017,NutriPulse Creatine + Beta-Alanine Blend - Mango 300g,Creatine,Creatine Blends,Mango,250g,537.3,1049,48.78,2023-05-11,1
+PROD018,NutriPulse BCAA - Watermelon 250g,Performance,BCAA,Watermelon,250g,534.66,999,46.48,2022-02-13,1
+PROD019,NutriPulse BCAA - Mango 250g,Performance,BCAA,Mango,250g,564.93,999,43.45,2022-02-07,1
+PROD020,NutriPulse Pre-Workout - Blue Razz 250g,Performance,Pre-Workout,Watermelon,250g,640.63,1199,46.57,2022-01-13,1
+PROD021,NutriPulse Pre-Workout - Fruit Punch 250g,Performance,Pre-Workout,Strawberry,250g,659.69,1199,44.98,2022-02-05,1
+PROD022,NutriPulse Pre-Workout - Unflavoured 250g,Performance,Pre-Workout,Unflavoured,250g,574.78,1099,47.7,2022-08-30,1
+PROD023,NutriPulse Fish Oil - 60 Softgels,Vitamins & Health,Fish Oil,Unflavoured,120 Softgels,278.49,499,44.19,2022-02-01,1
+PROD024,NutriPulse Fish Oil - 120 Softgels,Vitamins & Health,Fish Oil,Unflavoured,120 Softgels,468.65,849,44.8,2022-01-28,1
+PROD025,NutriPulse Omega-3 - 60 Softgels,Vitamins & Health,Omega-3,Unflavoured,120 Softgels,297.72,549,45.77,2022-01-30,1
+PROD026,NutriPulse Omega-3 - 90 Softgels,Vitamins & Health,Omega-3,Unflavoured,90 Capsules,420.49,749,43.86,2023-10-07,1
+PROD027,NutriPulse Multivitamins - 30 Tablets,Vitamins & Health,Multivitamins,Unflavoured,30 Tablets,232.94,399,41.62,2022-01-16,1
+PROD028,NutriPulse Multivitamins - 60 Tablets,Vitamins & Health,Multivitamins,Unflavoured,60 Tablets,350.85,649,45.94,2022-02-14,1
+PROD029,NutriPulse Vitamin D3 - 60 Capsules,Vitamins & Health,Vitamin D3,Unflavoured,90 Capsules,189.16,349,45.8,2022-01-06,1
+PROD030,NutriPulse Vitamin D3 - 90 Capsules,Vitamins & Health,Vitamin D3,Unflavoured,90 Capsules,280.74,499,43.74,2023-11-18,1
+PROD031,NutriPulse Health Stack Bundle (Fish Oil + D3 + Multi),Vitamins & Health,Bundle Products,Unflavoured,90 Capsules,638.47,1199,46.75,2023-10-02,1
